@@ -1,0 +1,134 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: burlywood;
+    color: #222;
+}
+.navbar{
+    background: #004d66;
+    padding: 10px;
+}
+.navbar ul{
+    list-style: none;
+    margin: 0;
+padding: 0;
+display: flex;
+gap: 20px;
+}
+.navbar a{
+    color: burlywood;
+    text-decoration: none;
+    font-weight: bold;
+}
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    background: #006680;
+    padding: 10px;
+    list-style: none;
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+.hero{
+    height: 300px;
+    background-image: url(ia.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: burlywood;
+    text-shadow: 2px 2px 4px black;
+    font-size: 2.2rem;
+    padding: 20px;
+}
+.texto-principal{
+    padding: 20px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+details{
+    width: 90%;
+    background: blanchedalmond;
+    margin: 10px auto;
+    padding: 10px;
+    border: 1px solid palevioletred;
+    border-radius: 6px;
+}
+summary{
+    cursor: pointer;
+    font-weight: bold;
+}
+.tabla-contenedor{
+    width: 100%;
+    overflow-x: auto;
+}
+table{
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: aqua;
+}
+td{
+    border: 1px solid black;
+    height: 30px;
+    text-align: center;
+}
+.footer-index{
+    background: #006680;
+    padding: 15px;
+    text-align: center;
+}
+.titulo-seccion{
+    text-align: center;
+padding-top: 20px;
+font-size: 2;
+}
+.contenedor-img{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.contenedor-img img{
+    padding: 60%;
+    max-width: 400px;
+    border-radius: 10px
+}
+.text-seccion{
+    text-align: center;
+    padding: 0 20px 20px;
+    font-size: 1.1rem;
+    color: black;
+}
+.footer-seccion{
+    background: salmon;
+    padding: 15px;
+    text-align: center;
+}
+.btn-youtube{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+@media (max-width:768px){
+    .hero{
+        font-size: 1.8rem;
+        height: 220px;
+    }
+    .navbar ul{
+        flex-direction: column;
+        align-items: center;
+    }
+    .contenedor-img img{
+        width: 80%;
+    }
+}
+img {
+width: 500px;
+height: auto;
+}
